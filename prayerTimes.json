@@ -1,8 +1,8 @@
 {
-  "day": "2026-11-28",
+  "day": "2026-11-29",
   "date": {
-    "hijri": "18 Jumādá al-ākhirah, 1448",
-    "gregorian": "28 November, 2026"
+    "hijri": "19 Jumādá al-ākhirah, 1448",
+    "gregorian": "29 November, 2026"
   },
   "locations": [
     {
@@ -14,28 +14,28 @@
           "time": "06:30:00",
           "is_jummah": false,
           "jummah_order": null,
-          "start": "06:02"
+          "start": "06:03"
         },
         {
           "name": "Dhuhr",
           "time": "12:30:00",
           "is_jummah": false,
           "jummah_order": null,
-          "start": "12:05"
+          "start": "12:06"
         },
         {
           "name": "Jummah 1",
           "time": "12:40:00",
           "is_jummah": true,
           "jummah_order": 1,
-          "start": "12:05"
+          "start": "12:06"
         },
         {
           "name": "Jummah 2",
           "time": "13:40:00",
           "is_jummah": true,
           "jummah_order": 2,
-          "start": "12:05"
+          "start": "12:06"
         },
         {
           "name": "Asr",
@@ -69,21 +69,21 @@
           "time": "06:30:00",
           "is_jummah": false,
           "jummah_order": null,
-          "start": "06:02"
+          "start": "06:03"
         },
         {
           "name": "Jummah 1",
           "time": "13:30:00",
           "is_jummah": true,
           "jummah_order": 1,
-          "start": "12:05"
+          "start": "12:06"
         },
         {
           "name": "Dhuhr",
           "time": "13:45:00",
           "is_jummah": false,
           "jummah_order": null,
-          "start": "12:05"
+          "start": "12:06"
         },
         {
           "name": "Asr",
@@ -116,5 +116,5 @@
   "isha": "18:30:00",
   "jumah1": "12:40:00",
   "jumah2": "13:40:00",
-  "updatedAt": "2026-11-29T02:56:38Z"
+  "updatedAt": "2026-11-29T20:21:15Z"
 }
