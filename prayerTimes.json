@@ -1,8 +1,8 @@
 {
-  "day": "2026-12-08",
+  "day": "2026-12-09",
   "date": {
-    "hijri": "28 Jumādá al-ākhirah, 1448",
-    "gregorian": "08 December, 2026"
+    "hijri": "29 Jumādá al-ākhirah, 1448",
+    "gregorian": "09 December, 2026"
   },
   "locations": [
     {
@@ -14,35 +14,35 @@
           "time": "06:30:00",
           "is_jummah": false,
           "jummah_order": null,
-          "start": "06:11"
+          "start": "06:12"
         },
         {
           "name": "Dhuhr",
           "time": "12:30:00",
           "is_jummah": false,
           "jummah_order": null,
-          "start": "12:09"
+          "start": "12:10"
         },
         {
           "name": "Jummah 1",
           "time": "12:40:00",
           "is_jummah": true,
           "jummah_order": 1,
-          "start": "12:09"
+          "start": "12:10"
         },
         {
           "name": "Jummah 2",
           "time": "13:40:00",
           "is_jummah": true,
           "jummah_order": 2,
-          "start": "12:09"
+          "start": "12:10"
         },
         {
           "name": "Asr",
           "time": "15:00:00",
           "is_jummah": false,
           "jummah_order": null,
-          "start": "14:24"
+          "start": "14:25"
         },
         {
           "name": "Maghrib",
@@ -69,28 +69,28 @@
           "time": "06:30:00",
           "is_jummah": false,
           "jummah_order": null,
-          "start": "06:11"
+          "start": "06:12"
         },
         {
           "name": "Jummah 1",
           "time": "13:30:00",
           "is_jummah": true,
           "jummah_order": 1,
-          "start": "12:09"
+          "start": "12:10"
         },
         {
           "name": "Dhuhr",
           "time": "13:45:00",
           "is_jummah": false,
           "jummah_order": null,
-          "start": "12:09"
+          "start": "12:10"
         },
         {
           "name": "Asr",
           "time": "15:30:00",
           "is_jummah": false,
           "jummah_order": null,
-          "start": "14:24"
+          "start": "14:25"
         },
         {
           "name": "Maghrib",
@@ -116,5 +116,5 @@
   "isha": "18:30:00",
   "jumah1": "12:40:00",
   "jumah2": "13:40:00",
-  "updatedAt": "2026-12-08T20:46:28Z"
+  "updatedAt": "2026-12-09T05:29:04Z"
 }
