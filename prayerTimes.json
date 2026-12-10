@@ -1,8 +1,8 @@
 {
-  "day": "2026-12-09",
+  "day": "2026-12-10",
   "date": {
-    "hijri": "29 Jumādá al-ākhirah, 1448",
-    "gregorian": "09 December, 2026"
+    "hijri": "1 Rajab, 1448",
+    "gregorian": "10 December, 2026"
   },
   "locations": [
     {
@@ -56,7 +56,7 @@
           "time": "18:30:00",
           "is_jummah": false,
           "jummah_order": null,
-          "start": "18:07"
+          "start": "18:08"
         }
       ]
     },
@@ -104,7 +104,7 @@
           "time": "20:00:00",
           "is_jummah": false,
           "jummah_order": null,
-          "start": "18:07"
+          "start": "18:08"
         }
       ]
     }
@@ -116,5 +116,5 @@
   "isha": "18:30:00",
   "jumah1": "12:40:00",
   "jumah2": "13:40:00",
-  "updatedAt": "2026-12-09T05:29:04Z"
+  "updatedAt": "2026-12-10T08:31:35Z"
 }
