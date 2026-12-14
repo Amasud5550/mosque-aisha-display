@@ -1,8 +1,8 @@
 {
-  "day": "2026-12-13",
+  "day": "2026-12-14",
   "date": {
-    "hijri": "4 Rajab, 1448",
-    "gregorian": "13 December, 2026"
+    "hijri": "5 Rajab, 1448",
+    "gregorian": "14 December, 2026"
   },
   "locations": [
     {
@@ -11,35 +11,35 @@
       "prayers": [
         {
           "name": "Fajr",
-          "time": "06:30:00",
+          "time": "06:45:00",
           "is_jummah": false,
           "jummah_order": null,
           "start": "06:15"
-        },
-        {
-          "name": "Dhuhr",
-          "time": "12:30:00",
-          "is_jummah": false,
-          "jummah_order": null,
-          "start": "12:11"
         },
         {
           "name": "Jummah 1",
           "time": "12:40:00",
           "is_jummah": true,
           "jummah_order": 1,
-          "start": "12:11"
+          "start": "12:12"
+        },
+        {
+          "name": "Dhuhr",
+          "time": "12:45:00",
+          "is_jummah": false,
+          "jummah_order": null,
+          "start": "12:12"
         },
         {
           "name": "Jummah 2",
           "time": "13:40:00",
           "is_jummah": true,
           "jummah_order": 2,
-          "start": "12:11"
+          "start": "12:12"
         },
         {
           "name": "Asr",
-          "time": "15:00:00",
+          "time": "14:45:00",
           "is_jummah": false,
           "jummah_order": null,
           "start": "14:25"
@@ -66,7 +66,7 @@
       "prayers": [
         {
           "name": "Fajr",
-          "time": "06:30:00",
+          "time": "06:45:00",
           "is_jummah": false,
           "jummah_order": null,
           "start": "06:15"
@@ -76,14 +76,14 @@
           "time": "13:30:00",
           "is_jummah": true,
           "jummah_order": 1,
-          "start": "12:11"
+          "start": "12:12"
         },
         {
           "name": "Dhuhr",
           "time": "13:45:00",
           "is_jummah": false,
           "jummah_order": null,
-          "start": "12:11"
+          "start": "12:12"
         },
         {
           "name": "Asr",
@@ -109,12 +109,12 @@
       ]
     }
   ],
-  "fajr": "06:30:00",
-  "dhuhr": "12:30:00",
-  "asr": "15:00:00",
+  "fajr": "06:45:00",
+  "dhuhr": "12:45:00",
+  "asr": "14:45:00",
   "maghrib": "16:43",
   "isha": "18:30:00",
   "jumah1": "12:40:00",
   "jumah2": "13:40:00",
-  "updatedAt": "2026-12-13T16:33:31Z"
+  "updatedAt": "2026-12-14T20:30:47Z"
 }
