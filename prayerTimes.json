@@ -35,7 +35,7 @@
           "time": "14:45:00",
           "is_jummah": false,
           "jummah_order": null,
-          "start": "14:27"
+          "start": "14:26"
         },
         {
           "name": "Maghrib",
@@ -76,7 +76,7 @@
           "time": "15:30:00",
           "is_jummah": false,
           "jummah_order": null,
-          "start": "14:27"
+          "start": "14:26"
         },
         {
           "name": "Maghrib",
@@ -102,5 +102,5 @@
   "isha": "18:30:00",
   "jumah1": "12:40:00",
   "jumah2": "13:40:00",
-  "updatedAt": "2026-12-18T09:22:50Z"
+  "updatedAt": "2026-12-18T15:55:06Z"
 }
