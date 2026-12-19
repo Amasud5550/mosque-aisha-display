@@ -1,8 +1,8 @@
 {
-  "day": "2026-12-18",
+  "day": "2026-12-19",
   "date": {
-    "hijri": "9 Rajab, 1448",
-    "gregorian": "18 December, 2026"
+    "hijri": "10 Rajab, 1448",
+    "gregorian": "19 December, 2026"
   },
   "locations": [
     {
@@ -14,13 +14,20 @@
           "time": "06:45:00",
           "is_jummah": false,
           "jummah_order": null,
-          "start": "06:18"
+          "start": "06:19"
         },
         {
           "name": "Jummah 1",
           "time": "12:40:00",
           "is_jummah": true,
           "jummah_order": 1,
+          "start": "12:14"
+        },
+        {
+          "name": "Dhuhr",
+          "time": "12:45:00",
+          "is_jummah": false,
+          "jummah_order": null,
           "start": "12:14"
         },
         {
@@ -62,13 +69,20 @@
           "time": "06:45:00",
           "is_jummah": false,
           "jummah_order": null,
-          "start": "06:18"
+          "start": "06:19"
         },
         {
           "name": "Jummah 1",
           "time": "13:30:00",
           "is_jummah": true,
           "jummah_order": 1,
+          "start": "12:14"
+        },
+        {
+          "name": "Dhuhr",
+          "time": "13:45:00",
+          "is_jummah": false,
+          "jummah_order": null,
           "start": "12:14"
         },
         {
@@ -96,11 +110,11 @@
     }
   ],
   "fajr": "06:45:00",
-  "dhuhr": null,
+  "dhuhr": "12:45:00",
   "asr": "14:45:00",
   "maghrib": "16:44",
   "isha": "18:30:00",
   "jumah1": "12:40:00",
   "jumah2": "13:40:00",
-  "updatedAt": "2026-12-19T04:51:15Z"
+  "updatedAt": "2026-12-19T10:36:07Z"
 }
