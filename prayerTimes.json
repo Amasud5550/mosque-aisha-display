@@ -1,8 +1,8 @@
 {
-  "day": "2026-12-19",
+  "day": "2026-12-20",
   "date": {
-    "hijri": "10 Rajab, 1448",
-    "gregorian": "19 December, 2026"
+    "hijri": "11 Rajab, 1448",
+    "gregorian": "20 December, 2026"
   },
   "locations": [
     {
@@ -21,21 +21,21 @@
           "time": "12:40:00",
           "is_jummah": true,
           "jummah_order": 1,
-          "start": "12:14"
+          "start": "12:15"
         },
         {
           "name": "Dhuhr",
           "time": "12:45:00",
           "is_jummah": false,
           "jummah_order": null,
-          "start": "12:14"
+          "start": "12:15"
         },
         {
           "name": "Jummah 2",
           "time": "13:40:00",
           "is_jummah": true,
           "jummah_order": 2,
-          "start": "12:14"
+          "start": "12:15"
         },
         {
           "name": "Asr",
@@ -46,17 +46,17 @@
         },
         {
           "name": "Maghrib",
-          "time": "16:44",
+          "time": "16:45",
           "is_jummah": false,
           "jummah_order": null,
-          "start": "16:44"
+          "start": "16:45"
         },
         {
           "name": "Isha",
           "time": "18:30:00",
           "is_jummah": false,
           "jummah_order": null,
-          "start": "18:10"
+          "start": "18:11"
         }
       ]
     },
@@ -76,14 +76,14 @@
           "time": "13:30:00",
           "is_jummah": true,
           "jummah_order": 1,
-          "start": "12:14"
+          "start": "12:15"
         },
         {
           "name": "Dhuhr",
           "time": "13:45:00",
           "is_jummah": false,
           "jummah_order": null,
-          "start": "12:14"
+          "start": "12:15"
         },
         {
           "name": "Asr",
@@ -94,17 +94,17 @@
         },
         {
           "name": "Maghrib",
-          "time": "16:44",
+          "time": "16:45",
           "is_jummah": false,
           "jummah_order": null,
-          "start": "16:44"
+          "start": "16:45"
         },
         {
           "name": "Isha",
           "time": "20:00:00",
           "is_jummah": false,
           "jummah_order": null,
-          "start": "18:10"
+          "start": "18:11"
         }
       ]
     }
@@ -112,9 +112,9 @@
   "fajr": "06:45:00",
   "dhuhr": "12:45:00",
   "asr": "14:45:00",
-  "maghrib": "16:44",
+  "maghrib": "16:45",
   "isha": "18:30:00",
   "jumah1": "12:40:00",
   "jumah2": "13:40:00",
-  "updatedAt": "2026-12-19T10:36:07Z"
+  "updatedAt": "2026-12-20T14:17:23Z"
 }
