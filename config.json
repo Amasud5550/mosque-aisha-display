@@ -20,6 +20,14 @@
       "locations": 1,
       "from": "2026-11-10",
       "to": "2026-11-12"
+    },
+    {
+      "id": "t-mxwaa11rtjud",
+      "text": "Testing ",
+      "enabled": true,
+      "locations": "all",
+      "from": "",
+      "to": "2026-12-21"
     }
   ],
   "slides": [
