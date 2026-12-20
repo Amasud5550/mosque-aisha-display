@@ -32,6 +32,14 @@ export default {
       if (+(request.headers.get("Content-Length") || 0) > MAX_BODY) return json({ message: "That upload is too large (10 MB max)." }, 413, cors);
 
       const user = await verifyMicrosoftToken(request, env);
+
+      // Per-admin limit, so a stuck page or a stolen sign-in can't hammer GitHub.
+      // Only active if the RL binding is set up in wrangler.toml (see below).
+      if (env.RL) {
+        const { success } = await env.RL.limit({ key: String(user.oid || user.name) });
+        if (!success) return json({ message: "Too many changes too quickly. Wait a minute and try again." }, 429, cors);
+      }
+
       const res = await route(request, env, user);
       return withHeaders(res, cors);
     } catch (e) {
@@ -151,12 +159,10 @@ async function verifyMicrosoftToken(request, env) {
     header = JSON.parse(b64urlToText(parts[0]));
     payload = JSON.parse(b64urlToText(parts[1]));
   } catch { throw httpError(401, "Please sign in with Microsoft."); }
-  if (header.alg !== "RS256" || typeof header.kid !== "string") throw httpError(401, "Unsupported sign-in token.");
+  if (header.alg !== "RS256" || typeof header.kid !== "string" || header.kid.length > 100) throw httpError(401, "Unsupported sign-in token.");
 
-  const key = await signingKey(header.kid, env);
-  const valid = await crypto.subtle.verify("RSASSA-PKCS1-v1_5", key, b64urlToBytes(parts[2]), new TextEncoder().encode(`${parts[0]}.${parts[1]}`));
-  if (!valid) throw httpError(401, "Sign-in token isn't genuine.");
-
+  // Cheap checks first (expiry, tenant, issuer, app), so junk tokens are turned away
+  // before any crypto or any call to Microsoft. The signature is still verified below.
   const now = Math.floor(Date.now() / 1000);
   const skew = 300;
   if (typeof payload.exp !== "number" || payload.exp < now - skew) throw httpError(401, "Your sign-in has expired. Please sign in again.");
@@ -168,6 +174,11 @@ async function verifyMicrosoftToken(request, env) {
   if (!issuers.includes(String(payload.iss || "").toLowerCase())) throw httpError(401, "Sign-in token came from the wrong place.");
   const audiences = [env.CLIENT_ID.toLowerCase(), `api://${env.CLIENT_ID.toLowerCase()}`];
   if (!audiences.includes(String(payload.aud || "").toLowerCase())) throw httpError(401, "Sign-in token is for a different app.");
+
+  const key = await signingKey(header.kid, env);
+  const valid = await crypto.subtle.verify("RSASSA-PKCS1-v1_5", key, b64urlToBytes(parts[2]), new TextEncoder().encode(`${parts[0]}.${parts[1]}`));
+  if (!valid) throw httpError(401, "Sign-in token isn't genuine.");
+
   const scopes = String(payload.scp || "").split(" ");
   if (!scopes.includes(SCOPE)) throw httpError(403, "This sign-in didn't include permission to manage the display.");
 
@@ -182,9 +193,12 @@ async function verifyMicrosoftToken(request, env) {
 }
 
 async function signingKey(kid, env) {
-  const fresh = Date.now() - jwksCache.at < 60 * 60 * 1000;
-  let jwk = fresh && jwksCache.keys?.find((k) => k.kid === kid);
-  if (!jwk) {
+  // Refresh Microsoft's keys at most hourly, or at most every 5 minutes when a token names
+  // a key we don't know. Without this limit, a flood of fake tokens with made-up key IDs
+  // would make the Worker call Microsoft on every single request.
+  const age = Date.now() - jwksCache.at;
+  let jwk = jwksCache.keys?.find((k) => k.kid === kid);
+  if (age > 60 * 60 * 1000 || (!jwk && age > 5 * 60 * 1000)) {
     const res = await fetch(`https://login.microsoftonline.com/${encodeURIComponent(env.TENANT_ID)}/discovery/v2.0/keys`);
     if (!res.ok) throw httpError(503, "Couldn't reach Microsoft to check your sign-in.");
     jwksCache = { keys: (await res.json()).keys || [], at: Date.now() };

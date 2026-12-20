@@ -1,5 +1,5 @@
 # Cloudflare Worker that lets volunteers sign in to the display admin with Microsoft.
-# Deploy:  npx wrangler deploy          (from this worker/ folder)
+# Deploy:  npx wrangler deploy          (from this worker/ folder; needs Wrangler 4.36.0 or later)
 # Secret:  npx wrangler secret put GITHUB_TOKEN
 #          (fine-grained token: only the mosque-aisha-display repo, Contents + Actions: Read and write)
 
@@ -21,3 +21,14 @@ ALLOWED_ORIGIN = "https://amasud5550.github.io"
 # The one repository this Worker may change
 GITHUB_OWNER = "Amasud5550"
 GITHUB_REPO = "mosque-aisha-display"
+
+# Per-admin rate limit: each signed-in admin gets up to 60 requests a minute
+# (one page load is about 8). Extra requests get "Too many changes too quickly".
+# Counts are per Cloudflare location and approximate. Remove this block to turn it off.
+[[ratelimits]]
+name = "RL"
+namespace_id = "1001"
+
+  [ratelimits.simple]
+  limit = 60
+  period = 60
